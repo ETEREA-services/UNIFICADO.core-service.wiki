@@ -1,4 +1,4 @@
-# 📋 Wiki del Proyecto Eterea Core Service
+# 📋 Wiki del Proyecto Unificado Core Service
 
 Esta wiki sirve como un portal de acceso rápido a los recursos más importantes del proyecto.
 
